@@ -1,7 +1,7 @@
-def ft__garden_intro():
+def ft_garden_intro() -> None:
     name = "Rose"
-    height = "25"
-    age = "30"
+    height = 25
+    age = 30
     print("=== 🌱 Welcome to My Garden 🌱 ===")
     print()
     print(f"Plant : {name}")
@@ -10,5 +10,6 @@ def ft__garden_intro():
     print()
     print("=== End of Program ===")
 
+
 if __name__ == "__main__":
-    ft__garden_intro()
+    ft_garden_intro()
