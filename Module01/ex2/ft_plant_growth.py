@@ -1,5 +1,5 @@
 class Plant:
-    def __init__(self, name, height, day):
+    def __init__(self, name: str, height: float, day: int) -> None:
         self.name = name
         self.height = height
         self.day = day
@@ -15,14 +15,16 @@ class Plant:
 
 
 def ft_plant_growth() -> None:
-    starting_height = 10
+    starting_height = 10.0
     plant = Plant("Rose", starting_height, 9)
-    for i in range(8):
+    print("=== Garden Plant Growth ===")
+    plant.show()
+    for i in range(1, 8):
         plant.age()
         plant.grow()
         print(f"=== Day {i} ===")
         plant.show()
-    print(f"Growth this week: {plant.height - starting_height}cm")
+    print(f"Growth this week: {round(plant.height - starting_height, 1)}cm")
 
 
 if __name__ == "__main__":
